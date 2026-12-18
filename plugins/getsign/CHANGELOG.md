@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.2
+
+- The plugin's repository is now `Getsign-JP/getsign-monday-mcp-plugin`. The old address, `Getsign-JP/getsign-mcp-plugin`, redirects to it for now, so an existing install keeps updating; new installs should use the new address.
+
 ## 1.3.1
 
 - Meets the Claude plugin directory's policy for organizations it has not verified, which refused 1.3.0. Skills no longer declare `allowed-tools`, so Claude Code asks before a GetSign tool runs the first time. The Claude Code MCP entry no longer sends the `x-getsign-surface` and `x-getsign-plugin-version` labels. The logo ships as `assets/logo.png`, because the directory accepts no SVG. The set-up skill no longer describes the sign-in in terms of tokens.
@@ -41,7 +45,7 @@
 
 ## 1.2.0
 
-- First-class in Codex: ships OpenAI's `.codex-plugin/plugin.json` and a root `.agents/plugins/marketplace.json`, so `codex plugin marketplace add Getsign-JP/getsign-mcp-plugin` resolves GetSign's own listing — display name, category, and composer prompts — instead of falling back to the Claude-format index.
+- First-class in Codex: ships OpenAI's `.codex-plugin/plugin.json` and a root `.agents/plugins/marketplace.json`, so `codex plugin marketplace add Getsign-JP/getsign-monday-mcp-plugin` resolves GetSign's own listing — display name, category, and composer prompts — instead of falling back to the Claude-format index.
 - A DOCX merge-tag step was added to the document flows, so the skills no longer stop short of a document that carries `{{Column Title}}` tokens: `getsign_validate_document_placeholders` checks those tokens once the template is on the workflow.
 
 ## 1.1.2

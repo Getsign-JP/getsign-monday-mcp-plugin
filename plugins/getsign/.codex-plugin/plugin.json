@@ -1,14 +1,14 @@
 {
   "name": "getsign",
-  "version": "1.3.1",
+  "version": "1.3.2",
   "description": "Send documents for e-signature from monday.com boards and track them to completion. Upload a document or use one already in a board File column, map signature fields to a signer column, send, see who still hasn't signed, and download the signed copy.",
   "author": {
     "name": "GetSign",
     "url": "https://getsign.io",
     "email": "appsupport@jetpackwork.com"
   },
-  "homepage": "https://github.com/Getsign-JP/getsign-mcp-plugin/tree/main/plugins/getsign",
-  "repository": "https://github.com/Getsign-JP/getsign-mcp-plugin",
+  "homepage": "https://github.com/Getsign-JP/getsign-monday-mcp-plugin/tree/main/plugins/getsign",
+  "repository": "https://github.com/Getsign-JP/getsign-monday-mcp-plugin",
   "license": "MIT",
   "keywords": [
     "getsign",
@@ -102,7 +102,7 @@
         "demo_recording_url": "https://www.loom.com/share/e304f2d965a94eaeae67ce1ad78bebfc"
       },
       "publication": {
-        "release_notes": "Meets the Claude plugin directory's policy for organizations it has not verified, which refused 1.3.0. Skills no longer declare `allowed-tools`, so Claude Code asks before a GetSign tool runs the first time. The Claude Code MCP entry no longer sends the `x-getsign-surface` and `x-getsign-plugin-version` labels. The logo ships as `assets/logo.png`, because the directory accepts no SVG. The set-up skill no longer describes the sign-in in terms of tokens."
+        "release_notes": "The plugin's repository is now `Getsign-JP/getsign-monday-mcp-plugin`. The old address, `Getsign-JP/getsign-mcp-plugin`, redirects to it for now, so an existing install keeps updating; new installs should use the new address."
       }
     }
   }

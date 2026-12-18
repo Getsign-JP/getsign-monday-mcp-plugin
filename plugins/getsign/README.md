@@ -10,7 +10,7 @@ Discover**, search for "GetSign", and press **Add**.
 ## Install — Claude Code
 
 ```
-/plugin marketplace add Getsign-JP/getsign-mcp-plugin
+/plugin marketplace add Getsign-JP/getsign-monday-mcp-plugin
 /plugin install getsign@getsign
 ```
 
@@ -24,7 +24,7 @@ nested layout imports the same way a root-level plugin would.
 ## Install — Codex
 
 ```
-codex plugin marketplace add Getsign-JP/getsign-mcp-plugin
+codex plugin marketplace add Getsign-JP/getsign-monday-mcp-plugin
 codex plugin add getsign@getsign
 ```
 
